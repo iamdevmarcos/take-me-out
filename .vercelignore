@@ -1,0 +1,13 @@
+node_modules
+dist
+local
+.vercel
+*.mp3
+*.m4a
+*.flac
+*.wav
+*.lrc
+*.srt
+*.vtt
+
+Take-Me-Out.html
